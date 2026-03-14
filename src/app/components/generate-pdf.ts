@@ -1,6 +1,7 @@
 import jsPDF from "jspdf";
+import { ReportUser } from "../types/report";
 
-export function generatePDF(data: any[]) {
+export function generatePDF(data: ReportUser[]) {
 
   const doc = new jsPDF()
 

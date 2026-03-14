@@ -1,8 +1,9 @@
+import { ReportUser } from "@/app/types/report"
 import { NextResponse } from "next/server"
 
 export async function GET() {
 
-  const reports = [
+  const reports: ReportUser[] = [
     {
       id: 1,
       name: 'João Silva',

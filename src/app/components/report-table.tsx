@@ -1,6 +1,11 @@
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { ReportUser } from "../types/report";
 
-export function ReportTable({ data }: any) {
+type Props = {
+  data: ReportUser[]
+}
+
+export function ReportTable({ data }: Props) {
   return (
     <Table>
 
@@ -14,7 +19,7 @@ export function ReportTable({ data }: any) {
 
       <TableBody>
 
-        {data.map((user: any) => (
+        {data.map((user) => (
 
           <TableRow key={user.id}>
 

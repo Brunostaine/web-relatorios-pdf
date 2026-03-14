@@ -1,12 +1,13 @@
 'use client';
 
-import { useEffect, useState } from "react";
-import { ReportTable } from "./components/report-table";
 import { Button } from "@/components/ui/button";
+import { useEffect, useState } from "react";
 import { generatePDF } from "./components/generate-pdf";
+import { ReportTable } from "./components/report-table";
+import { ReportUser } from "./types/report";
 
 export default function Home() {
-  const [data, setData] = useState([]);
+  const [data, setData] = useState<ReportUser[]>([]);
 
   useEffect(() => {
 
